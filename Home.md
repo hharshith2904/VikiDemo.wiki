@@ -1,5 +1,5 @@
 # Welcome to the VikiDemo wiki!
 ## Content:
-1.[[Hello]]
+1.Welcome Page [[hello.py]].
 2.
 3.
